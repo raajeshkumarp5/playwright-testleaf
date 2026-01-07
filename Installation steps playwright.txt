@@ -1,0 +1,59 @@
+Complete installation of playwright javascript /typescript.
+
+✅ Step-by-Step Playwright + TypeScript Setup
+📌 Prerequisites:
+Node.js installed (preferably latest LTS)
+
+npm -v 
+
+npx -v
+
+
+npm or yarn installed
+
+A code editor like VS Code
+
+
+
+Step 1: Create a New Project Directory
+
+mkdir playwright-ts-demo
+cd playwright-ts-demo
+
+
+Step 2: Initialize package.json   This will generate a package.json file.
+
+npm init -y    
+
+🧪 Step 3: Install Playwright
+
+npm install -D playwright
+
+🔄 Or if you want to include browser binaries:
+
+npx playwright install
+
+
+🔡 Step 4: Install TypeScript & Related Tools
+
+npm install -D typescript ts-node @types/node
+
+📝 Step 5: Initialize TypeScript Configuration  This creates a tsconfig.json. Modify it like below for Playwright compatibility:
+
+npx tsc --init
+
+
+If you want to use Playwright Test framework:
+
+✅ Install Playwright Test with TypeScript
+
+npm init playwright@latest
+
+hoose TypeScript, Playwright Test, and browsers as per your need.
+
+This will:
+
+Set up playwright.config.ts
+
+Create tests/example.spec.ts
+
